@@ -1,33 +1,18 @@
-require("config.lazy")
+-- Leader keys must be set before any mappings (or plugins) are defined.
+vim.g.mapleader = " "
+vim.g.maplocalleader = " "
 
--- Option j, k
-vim.keymap.set("n", "∆", "<cmd>cnext<CR>")
-vim.keymap.set("n", "˚", "<cmd>cprev<CR>")
+-- Experimental redesigned message/cmdline UI (Neovim 0.12+). Messages appear in a
+-- small floating window that fades out, which suits cmdheight = 0.
+-- Remove this line to go back to the legacy message display. See :help ui2
+require("vim._core.ui2").enable({ msg = { targets = "msg" } })
 
--- Rebind c-c to ecs
-vim.keymap.set("i", "<C-c>", "<Esc>")
+require("config.options")
+require("config.keymaps")
+require("config.autocmds")
+require("config.commands")
+require("config.diagnostics")
+require("config.plugins")
 
--- paste without overriding buffer
-vim.keymap.set("x", "<leader>p", [["_dP]])
-
-vim.api.nvim_create_autocmd('TermOpen', {
-  group = vim.api.nvim_create_augroup('custom-term-open', { clear = true }),
-  callback = function()
-    vim.opt.number = false
-    vim.opt.relativenumber = false
-  end,
-})
-
-vim.keymap.set("n", "<space>st", function()
-  vim.cmd.vnew()
-  vim.cmd.term()
-  vim.cmd.wincmd("J")
-  vim.api.nvim_win_set_height(0, 15)
-end)
-
-vim.opt.shiftwidth = 4
-vim.opt.number = true
-vim.opt.relativenumber = true
-vim.o.termguicolors = true
-vim.diagnostic.config({ virtual_text = true })
-vim.opt.scrolloff = 10
+-- Custom UI pieces (after plugins, so the colorscheme palette is available)
+require("utils.tabline").setup()

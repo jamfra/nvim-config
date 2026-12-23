@@ -1,0 +1,37 @@
+-- Shared icon set, so every UI piece (gutter, statusline, completion menu, ...) uses the same symbols.
+return {
+  diagnostics = {
+    Error = " ",
+    Warn = " ",
+    Info = " ",
+    Hint = " ",
+  },
+  -- LSP completion item kinds
+  kinds = {
+    Text = "󰉿",
+    Method = "󰊕",
+    Function = "󰊕",
+    Constructor = "",
+    Field = "",
+    Variable = "󰀫",
+    Class = "",
+    Interface = "",
+    Module = "",
+    Property = "",
+    Unit = "",
+    Value = "",
+    Enum = "",
+    Keyword = "",
+    Snippet = "",
+    Color = "",
+    File = "",
+    Reference = "",
+    Folder = "",
+    EnumMember = "",
+    Constant = "󰏿",
+    Struct = "",
+    Event = "",
+    Operator = "",
+    TypeParameter = "",
+  },
+}

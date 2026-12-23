@@ -69,8 +69,6 @@ opt.tabstop = 2
 opt.splitright = true
 opt.splitbelow = true
 
-opt.clipboard = "unnamedplus"
-
 -- Filetypes -------------------------------------------------------------------
 
 -- Neovim doesn't detect .mdx on its own (needed for formatting; highlighted as markdown)

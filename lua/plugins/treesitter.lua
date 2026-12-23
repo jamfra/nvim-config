@@ -22,7 +22,7 @@ vim.pack.add({
 
 local parsers = {
   "astro", "bash", "c", "cmake", "cpp", "css", "diff", "fish", "gitignore", "go",
-  "graphql", "html", "http", "java", "javascript", "jsdoc", "json", "lua", "luadoc",
+  "graphql", "html", "http", "java", "javascript", "jsdoc", "json", "kotlin", "lua", "luadoc",
   "luap", "markdown", "markdown_inline", "php", "printf", "python", "query", "regex",
   "rust", "scss", "sql", "svelte", "toml", "tsx", "typescript", "vim", "vimdoc",
   "xml", "yaml",

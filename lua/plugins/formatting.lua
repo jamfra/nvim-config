@@ -38,6 +38,7 @@ require("conform").setup({
     yaml = web,
     lua = { "stylua" },
     sh = { "shfmt" },
+    kotlin = { "ktlint" },
     fish = { "fish_indent" },
   },
   formatters = {

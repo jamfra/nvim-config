@@ -21,12 +21,14 @@ require("mason-tool-installer").setup({
     "css-lsp",
     "rust-analyzer",
     "copilot-language-server",
+    "kotlin-lsp",
     -- Formatters
     "prettier",
     "prettierd",
     "oxfmt",
     "stylua",
     "shfmt",
+    "ktlint",
   },
   auto_update = false,
   run_on_start = true,
@@ -53,6 +55,7 @@ vim.lsp.enable({
   "vtsls",
   "tailwindcss",
   "rust_analyzer",
+  "kotlin_lsp",
 })
 
 -- Keymaps ---------------------------------------------------------------------
